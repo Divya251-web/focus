@@ -2,6 +2,8 @@
 
 A Pomodoro study timer built with React.
 
+**Live demo:** https://focus-nine-rho.vercel.app/
+
 ## Features
 - Configurable focus and break lengths
 - Start, pause and reset
